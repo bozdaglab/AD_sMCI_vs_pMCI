@@ -97,7 +97,7 @@ SHAP and LIME are used to explain both early and late integration models.
 
 The toy dataset:
 ```
-data/toy/toy_complete_data.csv
+data/toy_complete_data.csv
 ```
 matches the ADNI schema used in the paper.
 
