@@ -9,5 +9,5 @@ The real datasets cannot be redistributed here. Please obtain them through ADNI/
 - Lipids and bile acids: UPenn metabolomics files (as cited in the paper)
 
 ## Toy data
-For reproducibility without sensitive data, this repository includes `data/toy/toy_complete_data.csv` with the same column-suffix conventions used by the code:
+For reproducibility without sensitive data, this repository includes `~/toy_complete_data.csv` with the same column-suffix conventions used by the code:
 - `*_snp`, `*_dm`, `*_gene`, `*_lip`, `*_bile`, and demographics features.
