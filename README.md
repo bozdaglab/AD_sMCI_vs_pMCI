@@ -42,7 +42,7 @@ Each modality is represented by a feature suffix:
 
 Script:
 ```
-code/Early_Late_integration.py
+~/Early_Late_integration.py
 ```
 
 ### 3.1 Early Integration (EI)
@@ -79,8 +79,8 @@ All are evaluated in both early and late integration modes.
 
 Scripts:
 ```
-code/run_interpretability_shap_lime.py
-code/run_shap_lime_10x.py
+~/run_interpretability_shap_lime.py
+~/run_shap_lime_10x.py
 ```
 
 SHAP and LIME are used to explain both early and late integration models.
@@ -97,7 +97,7 @@ SHAP and LIME are used to explain both early and late integration models.
 
 The toy dataset:
 ```
-code/toy_complete_data.csv
+~/toy_complete_data.csv
 ```
 matches the ADNI schema used in the paper.
 
