@@ -45,7 +45,7 @@ fi
 mkdir -p "$OUT_DIR"
 
 echo "[1/4] QC filtering..."
-plink --bfile "$BFILE"   --geno 0.1 --mind 0.01 --maf 0.05 --hwe 1e-6   --make-bed --out "$OUT_DIR/filter"
+plink --bfile "$BFILE"   --geno 0.1 --mind 0.05 --maf 0.05 --hwe 1e-6   --make-bed --out "$OUT_DIR/filter"
 
 if [[ -n "$PHENO" && -n "$PHENO_COL" ]]; then
   echo "[2/4] GWAS (logistic regression) with phenotype..."
