@@ -7,5 +7,5 @@ We run **10 independent fits** of an L1/ElasticNet logistic regression model and
 Consensus features are the **strict intersection across all 10 runs** per method.
 Final biomarkers are the **intersection between SHAP-consensus and LIME-consensus**.
 
-Run: `python code/interpretability/run_shap_lime_10x.py`
+Run: `python ~/run_shap_lime_10x.py`
 Outputs: `code/interpretability/out/*`
