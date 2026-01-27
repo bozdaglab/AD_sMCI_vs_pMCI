@@ -79,7 +79,6 @@ All are evaluated in both early and late integration modes.
 
 Scripts:
 ```
-~/run_interpretability_shap_lime.py
 ~/run_shap_lime_10x.py
 ```
 
