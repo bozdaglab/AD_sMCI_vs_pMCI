@@ -42,7 +42,7 @@ Each modality is represented by a feature suffix:
 
 Script:
 ```
-code/early_late/run_early_late_all_models.py
+code/Early_Late_integration.py
 ```
 
 ### 3.1 Early Integration (EI)
@@ -69,9 +69,9 @@ All are evaluated in both early and late integration modes.
 
 | Modality | Script |
 |--------|--------|
-| Lipids | `code/feature_selection/feature_selection_lipid.py` |
-| Gene + CpG | `code/feature_selection/feature_selection_gene_cpg.py` |
-| SNPs | `code/gwas_methylation/gwas_pipeline.sh` |
+| Lipids | `code/feature_selection_lipid.py` |
+| Gene + CpG | `code/feature_selection_gene_cpg.py` |
+| SNPs | `code/gwas_pipeline.sh` |
 
 ---
 
@@ -79,8 +79,8 @@ All are evaluated in both early and late integration modes.
 
 Scripts:
 ```
-code/interpretability/run_interpretability_shap_lime.py
-code/interpretability/run_shap_lime_10x.py
+code/run_interpretability_shap_lime.py
+code/run_shap_lime_10x.py
 ```
 
 SHAP and LIME are used to explain both early and late integration models.
@@ -97,7 +97,7 @@ SHAP and LIME are used to explain both early and late integration models.
 
 The toy dataset:
 ```
-data/toy_complete_data.csv
+code/toy_complete_data.csv
 ```
 matches the ADNI schema used in the paper.
 
