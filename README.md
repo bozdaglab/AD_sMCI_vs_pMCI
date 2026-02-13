@@ -16,6 +16,8 @@ Because the original ADNI datasets are sensitive and cannot be redistributed, we
 
 No features were selected for bile data modality.
 
+All the features finalized have been listed in `~/ML_models_feature_list.csv`
+
 ---
 
 ## 2. Prediction task
