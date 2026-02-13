@@ -125,7 +125,7 @@ To request access to ADNI data:
 ---
 To learn more about how ADNI data are collected and processed, please review the official documentation:
 
-      📄 https://adni.loni.usc.edu/help-faqs/adni-documentation/
+            🔗 https://adni.loni.usc.edu/help-faqs/adni-documentation/
 
 ---
 To request access to ADNI biospecimens:
