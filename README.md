@@ -112,7 +112,8 @@ There are two separate application processes depending on the type of ADNI resou
 - Data (e.g., imaging, genomic, clinical data, etc.)
 - Biospecimen samples (e.g., blood plasma, DNA, brain tissue, etc.)
 
-Note: All ADNI data and biospecimens are de-identified.
+Note: All ADNI data and biospecimens are de-identified. To learn more about how ADNI data are collected and processed, please review the official documentation:
+      🔗 https://adni.loni.usc.edu/help-faqs/adni-documentation/
 
 ---
 To request access to ADNI data:
@@ -122,11 +123,6 @@ To request access to ADNI data:
 
       🔗 https://adni.loni.usc.edu/data-samples/adni-data/#AccessData
   
----
-To learn more about how ADNI data are collected and processed, please review the official documentation:
-
-            🔗 https://adni.loni.usc.edu/help-faqs/adni-documentation/
-
 ---
 To request access to ADNI biospecimens:
 - Review the relevant biospecimen documentation.
