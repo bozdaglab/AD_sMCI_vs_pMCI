@@ -119,15 +119,17 @@ To request access to ADNI data:
 
 - Review and agree to the ADNI Data Use Agreement (DUA).
 - Submit your application through the ADNI Data portal:
-   🔗 https://adni.loni.usc.edu/data-samples/adni-data/#AccessData
+
+      🔗 https://adni.loni.usc.edu/data-samples/adni-data/#AccessData
   
 To learn more about how ADNI data are collected and processed, please review the official documentation:
 
-    📄 https://adni.loni.usc.edu/help-faqs/adni-documentation/
+      📄 https://adni.loni.usc.edu/help-faqs/adni-documentation/
 
 ---
 To request access to ADNI biospecimens:
 - Review the relevant biospecimen documentation.
 - Submit your application through the ADNI Samples portal:
-  🔗 https://adni.loni.usc.edu/data-samples/adni-samples/#ApplyForAccessToSamples
+
+      🔗 https://adni.loni.usc.edu/data-samples/adni-samples/#ApplyForAccessToSamples
 
