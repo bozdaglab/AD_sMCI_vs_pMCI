@@ -108,14 +108,15 @@ Replacing it with the real ADNI matrices reproduces the published results.
 Accessing ADNI Resources:
 
 There are two separate application processes depending on the type of ADNI resources you are requesting:
-```
+
 - Data (e.g., imaging, genomic, clinical data, etc.)
 - Biospecimen samples (e.g., blood plasma, DNA, brain tissue, etc.)
 
 Note: All ADNI data and biospecimens are de-identified.
+
 ---
 To request access to ADNI data:
-```
+
 - Review and agree to the ADNI Data Use Agreement (DUA).
 - Submit your application through the ADNI Data portal:
   🔗 https://adni.loni.usc.edu/data-samples/adni-data/#AccessData
