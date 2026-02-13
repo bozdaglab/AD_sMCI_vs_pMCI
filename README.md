@@ -2,7 +2,7 @@
 
 This repository contains code and documentation to reproduce the pipeline described in our paper for predicting progression from MCI to Alzheimer's disease using blood-based multi-omics data.
 
-Because the original ADNI datasets are sensitive and cannot be redistributed, we include a **toy dataset** (`data/toy_complete_data.csv`) that matches the expected schema used by the provided code.
+Because the original ADNI datasets are sensitive and cannot be redistributed, we include a **toy dataset** (`~/toy_complete_data.csv`) that matches the expected schema used by the provided code.
 
 ---
 
