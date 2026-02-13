@@ -69,9 +69,9 @@ All are evaluated in both early and late integration modes.
 
 | Modality | Script |
 |--------|--------|
-| Lipids | `code/feature_selection_lipid.py` |
-| Gene + CpG | `code/feature_selection_gene_cpg.py` |
-| SNPs | `code/gwas_pipeline.sh` |
+| Lipids | `~/feature_selection_lipid.py` |
+| Gene + CpG | `~/feature_selection_gene_cpg.py` |
+| SNPs | `~/gwas_pipeline.sh` |
 
 ---
 
