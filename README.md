@@ -6,7 +6,19 @@ Because the original ADNI datasets are sensitive and cannot be redistributed, we
 
 ---
 
-## 1. Prediction task
+## 1. Feature Selection
+
+| Modality | Script |
+|--------|--------|
+| Lipids | `~/feature_selection_lipid.py` |
+| Gene + CpG | `~/feature_selection_gene_cpg.py` |
+| SNPs | `~/gwas_pipeline.sh` |
+
+No features were selected for bile data modality.
+
+---
+
+## 2. Prediction task
 
 Binary classification:
 
@@ -23,7 +35,7 @@ All scripts internally map {1,2} → {0,1}.
 
 ---
 
-## 2. Modalities used
+## 3. Modalities used
 
 Each modality is represented by a feature suffix:
 
@@ -38,7 +50,7 @@ Each modality is represented by a feature suffix:
 
 ---
 
-## 3. Early vs Late Integration (core of the paper)
+## 4. Early vs Late Integration (core of the paper)
 
 Script:
 ```
@@ -53,7 +65,7 @@ Each modality produces a hard 0/1 prediction and the final decision is the major
 
 ---
 
-## 4. Models evaluated
+## 5. Models evaluated
 
 - L1 Logistic Regression  
 - SVM  
@@ -62,16 +74,6 @@ Each modality produces a hard 0/1 prediction and the final decision is the major
 - Neural Network  
 
 All are evaluated in both early and late integration modes.
-
----
-
-## 5. Feature Selection
-
-| Modality | Script |
-|--------|--------|
-| Lipids | `~/feature_selection_lipid.py` |
-| Gene + CpG | `~/feature_selection_gene_cpg.py` |
-| SNPs | `~/gwas_pipeline.sh` |
 
 ---
 
