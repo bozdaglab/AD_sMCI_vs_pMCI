@@ -271,6 +271,8 @@ def run_late_majority_vote(
 
 
 def main() -> None:
+    global RANDOM_STATE
+  
     root = repo_root_from_this_file()
     default_data = root / "data" / "toy" / "toy_complete_data.csv"
 
@@ -296,7 +298,6 @@ def main() -> None:
     if args.tie_break_to_one:
         tie_break_to_one = True
 
-    global RANDOM_STATE
     RANDOM_STATE = int(args.seed)
 
     X, y = load_data(data_path, label_col="Phenotype")
